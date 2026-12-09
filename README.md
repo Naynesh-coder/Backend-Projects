@@ -1,6 +1,6 @@
 # Backend Projects 🚀
 
-A collection of backend development projects built while learning and exploring modern backend technologies, REST APIs, authentication, database management, file uploads, payment integration, and real-world application development.
+A collection of backend development projects built while learning and exploring modern backend technologies, REST APIs, authentication, database management, file uploads, payment integration, real-time communication, and real-world application development.
 
 This repository documents my backend development journey through practical, hands-on projects, focusing on writing clean, scalable, and maintainable code.
 
@@ -18,6 +18,7 @@ Each project focuses on a specific backend concept, technology, or practical imp
 - **ODM:** Mongoose
 - **Authentication:** JWT, Cookies, bcrypt
 - **API Development:** REST APIs
+- **Real-Time Communication:** Socket.IO
 - **File Uploads:** ImageKit
 - **Payment Integration:** Razorpay
 - **Tools:** Git, GitHub, Postman, VS Code
@@ -28,12 +29,14 @@ Each project focuses on a specific backend concept, technology, or practical imp
 
 | No. | Project | Description | Status |
 |---|---|---|---|
-| 01 | Aggregation | MongoDB aggregation pipeline, data filtering, grouping, and analysis | 🔄 Learning |
-| 02 | Authentication | User registration, login, password hashing, and JWT authentication | 🔄 Learning |
-| 03 | Backend Cohort | Backend fundamentals and practical implementations from the cohort | 🔄 Learning |
-| 04 | ImageKit Integration | Image uploads, media management, and ImageKit integration | 🔄 Learning |
-| 05 | Mini Instagram | Instagram-like application with posts, users, and image uploads | 🔄 Learning |
-| 06 | Razorpay Integration | Payment gateway integration and payment processing | 🔄 Learning |
+| 01 | Aggregation | MongoDB aggregation pipeline, data filtering, grouping, and analysis | ✅ Concepts Understood |
+| 02 | Authentication | User registration, login, password hashing, and JWT authentication | ✅ Concepts Understood |
+| 03 | Backend Cohort | Backend fundamentals and practical implementations from the cohort | ✅ Concepts Understood |
+| 04 | CRUD Engine | Create, Read, Update, and Delete operations with backend implementation | ✅ Concepts Understood |
+| 05 | Gather Chart | Real-time chart communication application using Socket.IO | ✅ Concepts Understood |
+| 06 | ImageKit Integration | Image uploads, media management, and ImageKit integration | ✅ Concepts Understood |
+| 07 | Mini Instagram | Instagram-like application with posts, users, and image uploads | ✅ Concepts Understood |
+| 08 | Razorpay Integration | Payment gateway integration and payment processing | ✅ Concepts Understood |
 
 > Project descriptions and statuses will be updated as development progresses.
 
@@ -44,6 +47,7 @@ Each project focuses on a specific backend concept, technology, or practical imp
 - RESTful API Development
 - MongoDB and Mongoose
 - Database Aggregation
+- CRUD Operations
 - User Authentication and Authorization
 - Password Hashing and Security
 - JWT and Cookie-Based Authentication
@@ -51,6 +55,8 @@ Each project focuses on a specific backend concept, technology, or practical imp
 - File Upload and Image Management
 - Third-Party API Integration
 - Payment Gateway Integration
+- Socket.IO and Real-Time Communication
+- Real-Time Chart Data Communication
 - Environment Variables and Configuration
 - API Testing with Postman
 
@@ -60,23 +66,26 @@ Each project focuses on a specific backend concept, technology, or practical imp
 Backend-Projects/
 │
 ├── aggregation/
-│   └── README.md
+│   └── aggregation/
 │
-├── authentication/
-│   └── README.md
+├── authetication/
+│   └── server/
 │
-├── backend-cohort/
-│   └── README.md
+├── backend_cohort/
+│
+├── CRUD-Engine/
+│
+├── Gather-Chart/
 │
 ├── imagekit/
-│   └── README.md
 │
-├── mini-instagram/
-│   └── README.md
+├── mini instagram/
+│   └── imagekit/
+│       └── server/
 │
 ├── razorpay/
-│   └── README.md
 │
+├── .gitignore
 └── README.md
 ```
 
@@ -90,6 +99,7 @@ Backend-Projects/
 - Implement secure authentication systems.
 - Integrate third-party services.
 - Develop real-world backend applications.
+- Understand real-time communication using Socket.IO.
 - Improve code quality and project architecture.
 - Prepare for professional backend and full-stack developer roles.
 
@@ -100,7 +110,7 @@ This repository will continue to grow with new backend projects and implementati
 - Advanced Authentication & Authorization
 - Role-Based Access Control (RBAC)
 - Redis and Caching
-- Socket.IO and Real-Time Applications
+- Socket.IO Advanced Real-Time Applications
 - Advanced MongoDB Concepts
 - Payment Webhooks
 - API Rate Limiting
