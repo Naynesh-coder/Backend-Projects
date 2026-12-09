@@ -63,30 +63,29 @@ Each project focuses on a specific backend concept, technology, or practical imp
 ## 📁 Repository Structure
 
 ```text
+
 Backend-Projects/
-│
-├── aggregation/
-│   └── aggregation/
-│
-├── authetication/
-│   └── server/
-│
-├── backend_cohort/
 │
 ├── CRUD-Engine/
 │
-├── Gather-Chart/
+├── aggregation/
+│
+├── authetication/
+│
+├── backend_cohort/
+│
+├── gather-chart/
 │
 ├── imagekit/
 │
 ├── mini instagram/
-│   └── imagekit/
-│       └── server/
 │
 ├── razorpay/
 │
 ├── .gitignore
+│
 └── README.md
+
 ```
 
 *Each project can have its own README.md containing setup instructions, features, technologies, API documentation, and screenshots.*
